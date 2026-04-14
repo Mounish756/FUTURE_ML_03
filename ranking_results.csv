@@ -1,0 +1,6 @@
+Candidate,Extracted Skills,Rank Score,Match %,Missing Skills
+Alice Johnson,"Sql, Deep Learning, Nlp...",64.15,83.33,pytorch
+Dana White,"Python, C++, Machine Learning...",40.68,50.0,"sql, nlp, tensorflow"
+Charlie Brown,"Sql, Excel, Data Visualization...",11.23,16.67,"python, pytorch, machine learning, nlp, tensorflow"
+Edward Green,"Kubernetes, Docker, Azure...",3.22,0.0,"sql, python, pytorch, machine learning, nlp, tensorflow"
+Bob Smith,"Aws, Javascript, Java...",1.71,0.0,"sql, python, pytorch, machine learning, nlp, tensorflow"

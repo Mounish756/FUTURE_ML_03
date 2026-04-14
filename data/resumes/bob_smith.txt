@@ -1,0 +1,3 @@
+Name: Bob Smith
+Description: Full Stack Developer proficient in React, Node.js, and Java. Skilled in database management with MongoDB and AWS cloud services. Passionate about building scalable web applications.
+Skills: React, Node.js, Java, MongoDB, AWS, Docker, JavaScript

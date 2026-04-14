@@ -1,0 +1,3 @@
+Name: Charlie Brown
+Description: Data Analyst with expertise in data visualization and statistical analysis. Proficient in R, Tableau, and Excel. Strong background in marketing analytics.
+Skills: R, Tableau, Excel, Data Visualization, Statistics, SQL

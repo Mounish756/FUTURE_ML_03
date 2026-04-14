@@ -1,0 +1,3 @@
+Name: Alice Johnson
+Description: Experienced Data Scientist with a focus on machine learning and natural language processing. Proficient in Python, SQL, and TensorFlow. 5 years of experience in building recommendation systems.
+Skills: Python, Machine Learning, NLP, TensorFlow, SQL, Deep Learning

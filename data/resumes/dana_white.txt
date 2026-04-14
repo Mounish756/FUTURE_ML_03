@@ -1,0 +1,3 @@
+Name: Dana White
+Description: Machine Learning Engineer specialized in computer vision and Pytorch. Experienced in deploying models on edge devices. Strong knowledge of Python and C++.
+Skills: Machine Learning, Computer Vision, Pytorch, Python, C++, Edge Computing
